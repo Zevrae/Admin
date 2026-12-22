@@ -1,5 +1,6 @@
 'use client';
 
+import { ActivityPanel } from './ActivityPanel';
 import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import {
@@ -255,7 +256,7 @@ export default function AdminLayout() {
               {activeSection === 'collections' && <CollectionsSection />}
               {activeSection === 'categories' && <CategoriesSection />}
               {activeSection === 'discounts' && <DiscountsSection />}
-              {activeSection === 'analysis' && <AnalysisSection />}
+              {activeSection === 'analysis' && <><ActivityPanel /><AnalysisSection /></>}
             </motion.div>
           </AnimatePresence>
         </main>
